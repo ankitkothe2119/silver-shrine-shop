@@ -2,44 +2,44 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ArrowRight, Star } from "lucide-react";
-import yachtStatue from "@/assets/silver-yacht-statue.jpg";
-import sailboatStatue from "@/assets/silver-sailboat-statue.jpg";
-import anchorStatue from "@/assets/silver-anchor-statue.jpg";
+import brassItems from "@/assets/indian-brass-items.jpg";
+import textiles from "@/assets/indian-textiles.jpg";
+import jewelry from "@/assets/indian-jewelry.jpg";
 
 const FeaturedCollections = () => {
   const collections = [
     {
-      title: "Luxury Yachts",
-      description: "Elegant yacht sculptures capturing the essence of modern sailing",
-      image: yachtStatue,
-      price: "$289",
-      originalPrice: "$389",
+      title: "Brass Decor",
+      description: "Handcrafted brass items with intricate traditional patterns",
+      image: brassItems,
+      price: "₹2,890",
+      originalPrice: "₹3,890",
       badge: "Bestseller",
       badgeVariant: "default" as const
     },
     {
-      title: "Classic Sailboats", 
-      description: "Traditional sailboat designs with intricate detail work",
-      image: sailboatStatue,
-      price: "$189",
+      title: "Traditional Textiles", 
+      description: "Vibrant fabrics and silk scarves with authentic Indian designs",
+      image: textiles,
+      price: "₹1,890",
       badge: "New",
       badgeVariant: "secondary" as const
     },
     {
-      title: "Maritime Anchors",
-      description: "Symbol of strength and stability in nautical tradition",
-      image: anchorStatue,
-      price: "$159",
+      title: "Indian Jewelry",
+      description: "Elegant traditional jewelry pieces with exquisite craftsmanship",
+      image: jewelry,
+      price: "₹1,590",
       badge: "Limited",
       badgeVariant: "destructive" as const
     }
   ];
 
   const categories = [
-    { name: "Racing Yachts", count: 24, trending: true },
-    { name: "Historic Ships", count: 18, trending: false },
-    { name: "Modern Designs", count: 31, trending: true },
-    { name: "Compass Collection", count: 12, trending: false },
+    { name: "Handicrafts", count: 24, trending: true },
+    { name: "Home Decor", count: 18, trending: false },
+    { name: "Clothing & Textiles", count: 31, trending: true },
+    { name: "Jewelry & Accessories", count: 12, trending: false },
   ];
 
   return (
@@ -50,17 +50,17 @@ const FeaturedCollections = () => {
           <div className="flex items-center justify-center gap-2 text-accent mb-4">
             <Star className="h-5 w-5" />
             <span className="text-sm font-medium uppercase tracking-wider">
-              Featured Collections
+              Featured Indian Collections
             </span>
           </div>
           
           <h2 className="text-4xl font-bold text-primary mb-4">
-            Handcrafted Maritime Excellence
+            Handcrafted Indian Excellence
           </h2>
           
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Each statue is meticulously crafted by skilled artisans, bringing the spirit 
-            of the sea into your home or office.
+            Each piece is meticulously crafted by skilled Indian artisans, bringing the rich 
+            cultural heritage and traditional artistry into your home.
           </p>
         </div>
 

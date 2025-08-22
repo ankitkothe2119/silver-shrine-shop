@@ -14,23 +14,23 @@ const Header = () => {
   const navigationItems = [
     {
       title: "Home Decor",
-      items: ["Vases", "Wall Decor", "Tableware", "Maritime Art"]
+      items: ["Brass Items", "Wall Art", "Lamps & Lighting", "Traditional Decor"]
     },
     {
-      title: "Sailing Statues",
-      items: ["Sailboats", "Yachts", "Racing Boats", "Historic Ships"]
+      title: "Textiles",
+      items: ["Silk Scarves", "Traditional Fabrics", "Embroidered Items", "Handwoven Textiles"]
     },
     {
-      title: "Maritime Gifts",
-      items: ["Gifts for Him", "Gifts for Her", "Wedding Gifts", "Corporate Gifts"]
+      title: "Jewelry",
+      items: ["Traditional Jewelry", "Modern Designs", "Wedding Collection", "Silver Jewelry"]
     },
     {
-      title: "Collections",
-      items: ["Limited Edition", "Classic Series", "Modern Design", "Antique Style"]
+      title: "Handicrafts",
+      items: ["Wooden Items", "Pottery", "Metal Crafts", "Handmade Art"]
     },
     {
-      title: "Accessories",
-      items: ["Anchors", "Compasses", "Maritime Tools", "Nautical Decor"]
+      title: "Gifts",
+      items: ["Festival Gifts", "Corporate Gifts", "Wedding Gifts", "Special Occasions"]
     }
   ];
 
@@ -39,7 +39,7 @@ const Header = () => {
       {/* Top Bar */}
       <div className="bg-primary text-primary-foreground py-2">
         <div className="container mx-auto px-4 text-center text-sm">
-          Free Shipping on Orders Over $150 | Handcrafted Maritime Excellence
+          Free Shipping on Orders Over ₹5,000 | Authentic Indian Craftsmanship
         </div>
       </div>
 
@@ -57,7 +57,7 @@ const Header = () => {
           <div className="flex-1 max-w-xl relative">
             <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-muted-foreground h-4 w-4" />
             <Input
-              placeholder="Search sailing statues, maritime decor..."
+              placeholder="Search Indian goods, handicrafts, textiles..."
               className="pl-10 pr-4 py-2 w-full"
             />
           </div>

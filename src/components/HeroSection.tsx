@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Anchor } from "lucide-react";
-import heroImage from "@/assets/hero-sailing-statues.jpg";
+import heroImage from "@/assets/hero-indian-goods.jpg";
 
 const HeroSection = () => {
   return (
@@ -13,18 +13,18 @@ const HeroSection = () => {
               <div className="flex items-center gap-2 text-accent">
                 <Anchor className="h-5 w-5" />
                 <span className="text-sm font-medium uppercase tracking-wider">
-                  Maritime Excellence
+                  Authentic Indian Crafts
                 </span>
               </div>
               
               <h1 className="text-5xl lg:text-6xl font-bold text-primary leading-tight">
                 Exquisite
-                <span className="block text-accent">Sailing Statues</span>
+                <span className="block text-accent">Indian Goods</span>
               </h1>
               
               <p className="text-xl text-muted-foreground leading-relaxed">
-                Discover our handcrafted collection of premium silver sailing statues. 
-                Each piece captures the elegance and power of maritime heritage.
+                Discover our handcrafted collection of premium Indian goods. 
+                Each piece captures the rich heritage and artistry of Indian craftsmanship.
               </p>
             </div>
 
@@ -59,7 +59,7 @@ const HeroSection = () => {
             <div className="relative overflow-hidden rounded-2xl shadow-[var(--shadow-maritime)]">
               <img
                 src={heroImage}
-                alt="Premium silver sailing statues collection"
+                alt="Premium Indian handicrafts and traditional goods collection"
                 className="w-full h-[600px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent" />
