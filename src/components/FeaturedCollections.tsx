@@ -1,14 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, Star } from "lucide-react";
+import { ArrowRight, Star, ShoppingCart } from "lucide-react";
+import { useCart } from "@/contexts/CartContext";
 import brassItems from "@/assets/indian-brass-items.jpg";
 import textiles from "@/assets/indian-textiles.jpg";
 import jewelry from "@/assets/indian-jewelry.jpg";
 
 const FeaturedCollections = () => {
+  const { addToCart } = useCart();
   const collections = [
     {
+      id: "brass-decor-1",
       title: "Brass Decor",
       description: "Handcrafted brass items with intricate traditional patterns",
       image: brassItems,
@@ -18,6 +21,7 @@ const FeaturedCollections = () => {
       badgeVariant: "default" as const
     },
     {
+      id: "traditional-textiles-1",
       title: "Traditional Textiles", 
       description: "Vibrant fabrics and silk scarves with authentic Indian designs",
       image: textiles,
@@ -26,6 +30,7 @@ const FeaturedCollections = () => {
       badgeVariant: "secondary" as const
     },
     {
+      id: "indian-jewelry-1",
       title: "Indian Jewelry",
       description: "Elegant traditional jewelry pieces with exquisite craftsmanship",
       image: jewelry,
@@ -34,6 +39,15 @@ const FeaturedCollections = () => {
       badgeVariant: "destructive" as const
     }
   ];
+
+  const handleAddToCart = (item: typeof collections[0]) => {
+    addToCart({
+      id: item.id,
+      title: item.title,
+      price: item.price,
+      image: item.image,
+    });
+  };
 
   const categories = [
     { name: "Handicrafts", count: 24, trending: true },
@@ -99,10 +113,20 @@ const FeaturedCollections = () => {
                     )}
                   </div>
                   
-                  <Button variant="maritime-outline" size="sm" className="group">
-                    View Details
-                    <ArrowRight className="ml-1 h-3 w-3 group-hover:translate-x-1 transition-transform" />
-                  </Button>
+                  <div className="flex gap-2">
+                    <Button 
+                      variant="maritime" 
+                      size="sm" 
+                      onClick={() => handleAddToCart(item)}
+                      className="group"
+                    >
+                      <ShoppingCart className="h-3 w-3 mr-1" />
+                      Add to Cart
+                    </Button>
+                    <Button variant="maritime-outline" size="sm" className="group">
+                      <ArrowRight className="h-3 w-3" />
+                    </Button>
+                  </div>
                 </div>
               </CardContent>
             </Card>
