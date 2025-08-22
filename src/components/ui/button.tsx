@@ -18,6 +18,9 @@ const buttonVariants = cva(
           "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        maritime: "bg-gradient-to-r from-maritime-ocean-deep to-accent text-primary-foreground hover:shadow-[var(--shadow-button)] transition-all duration-300",
+        "maritime-outline": "border-2 border-accent bg-transparent text-accent hover:bg-accent hover:text-accent-foreground transition-all duration-300",
+        gold: "bg-maritime-gold text-maritime-ocean-deep hover:bg-maritime-gold/90 font-semibold",
       },
       size: {
         default: "h-10 px-4 py-2",

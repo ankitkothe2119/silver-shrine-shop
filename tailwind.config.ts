@@ -61,6 +61,13 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
+				},
+				maritime: {
+					gold: 'hsl(var(--maritime-gold))',
+					silver: 'hsl(var(--maritime-silver))',
+					'ocean-deep': 'hsl(var(--ocean-deep))',
+					'ocean-light': 'hsl(var(--ocean-light))',
+					'coastal-mist': 'hsl(var(--coastal-mist))'
 				}
 			},
 			borderRadius: {
